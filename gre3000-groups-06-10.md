@@ -2,7 +2,7 @@
 
 [60 组总目录](gre3000-group-plan.md) · [第 06 组](#第-06-组) · [第 07 组](#第-07-组) · [第 08 组](#第-08-组) · [第 09 组](#第-09-组) · [第 10 组](#第-10-组)
 
-**本卷 250 词、1,000 句。** 每词先写日常义，再写科研写作中的技术义或一般学术用法，各附两句原创英文例句。涉及历史、文学等语境时，例句展示相应学科的自然用法。
+**本卷 250 词、1,000 句。** 每词先写日常义，再写科研写作中的技术义或一般学术用法，各附两句原创英文例句。按词的常见用法选取学术语境，包括工程与材料、计算与统计、地球科学、生命科学，以及社会科学与人文。书面或罕见词会标注语体。
 
 ## 第 06 组
 
@@ -158,7 +158,7 @@
 **科研用法**　法规、实验审查或义务中的豁免
 
 - Archived public records were exempt from the new screening procedure.
-- The policy exempts units below the capacity threshold.
+- The policy exempts small businesses from annual reporting.
 
 ### dormant
 
@@ -455,7 +455,7 @@
 - She ad-libbed when the microphone failed.
 - His best line was an ad-lib.
 
-**科研用法**　口语产生或实验传播中的非脚本话语；勿与自由取食术语 ad libitum 混同
+**科研用法**　口语产生或实验传播中的非脚本话语；动物研究中的 ad libitum 指可自由取食或饮水，和这里的即兴用法要按语境辨认。
 
 - The coders marked each ad-lib as unscripted speech.
 - Presenters were told not to ad-lib during the recorded trial.
@@ -712,7 +712,7 @@
 **科研用法**　叙述影响重大的历史变化或制度事件
 
 - The study examines the aftermath of a momentous electoral change.
-- The historian treats the treaty as momentous.
+- The historian describes the discovery of the inscription as a momentous event.
 
 ### spate
 
@@ -808,7 +808,7 @@
 **科研用法**　植物或历史描述中的萎缩、皱缩，现代科技常用 shrivel
 
 - The exposed fruit appeared wizened after prolonged storage.
-- The record describes wizened leaves at the end of the drought.
+- The drought treatment produced wizened fruits with wrinkled skins.
 
 ### proclivity
 
@@ -975,9 +975,9 @@
 - I gave up on the turgid novel.
 - His turgid speech lasted an hour.
 
-**科研用法**　植物组织充分吸水、有膨压的状态
+**科研用法**　植物细胞吸水后对细胞壁产生正膨压的状态。
 
-- Turgid leaves had higher water potential than severely wilted leaves in this trial.
+- Turgid leaf cells maintained a positive pressure potential.
 - The cells became turgid after rehydration.
 
 ### cumbersome
@@ -1472,7 +1472,7 @@
 **科研用法**　药理、化学或生理中指拮抗另一作用
 
 - The compound antagonized the receptor response.
-- The second treatment antagonized the effect of the first.
+- The second compound antagonized the agonist-evoked response.
 
 ### aggregate
 
@@ -1577,7 +1577,7 @@
 - Her rise was meteoric.
 - The product enjoyed meteoric growth.
 
-**科研用法**　大气、地质和天文学中可指流星相关；meteoric water 指源于降水的水
+**科研用法**　天文学中指与流星有关。地质水文学中的 meteoric water 特指源于降水的水。
 
 - The isotopic signature was consistent with meteoric water.
 - The detector recorded a brief meteoric event.
@@ -1615,7 +1615,7 @@
 
 **科研用法**　材料在反复载荷下的疲劳损伤；人为疲劳
 
-- Fatigue cracking initiated near the weld.
+- Fatigue cracks initiated at the bolt holes after repeated loading.
 - Operator fatigue increased during long shifts.
 
 ### tenuous
@@ -1834,7 +1834,7 @@
 **科研用法**　优化网格或参数估计；提纯原料
 
 - The grid was refined until the response stabilised.
-- The solvent was refined by distillation.
+- The sugar syrup was refined by filtration and decolourisation.
 
 ### rationale
 
@@ -2038,7 +2038,7 @@
 **科研用法**　数学中的基数，坐标中的基本方向
 
 - The survey recorded the cardinal direction of each inlet.
-- The model treats rank as ordinal rather than as a cardinal measure.
+- The analysis treats utility scores as ordinal rather than cardinal.
 
 ### empirical
 
@@ -2392,7 +2392,7 @@
 **科研用法**　文献来源或历史叙述可信度不足
 
 - No primary document supports the apocryphal account.
-- The authors exclude observations with apocryphal provenance.
+- The authors excluded an apocryphal account that could not be traced to primary records.
 
 ### epithet
 
@@ -2415,7 +2415,7 @@
 
 **科研用法**　辊隙，如压延或涂布中两辊最接近处
 
-- Coating thickness was controlled by the nip gap.
+- The pressure-sensitive film was passed through the nip to map contact pressure.
 - The sheet entered the roller nip at constant speed.
 
 ### spiny
@@ -2461,7 +2461,7 @@
 - He soldered the wire back on.
 - I bought solder for the repair.
 
-**科研用法**　较低温的软钎焊或钎料连接工艺
+**科研用法**　软钎焊：用熔化的钎料连接部件，母材不熔化。solder 也指钎料。
 
 - The sensor leads were soldered to the board.
 - Solder joints were inspected for voids.
@@ -2776,7 +2776,7 @@
 **科研用法**　生态、农学中指能耐受低温等条件的品种
 
 - Hardy cultivars survived more frost events.
-- The trial compared hardy and cold-sensitive seedlings.
+- The trial compared frost-hardy cultivars with cultivars susceptible to cold.
 
 ### tepid
 
@@ -2967,7 +2967,7 @@
 
 **科研用法**　展示能力或以足够证据支持结论，通常比 suggest 更强
 
-- The trial demonstrated stable operation over 100 cycles.
+- The trial demonstrated stable performance across the tested range of light intensity.
 - The control experiment demonstrated that the offset arose in the detector.
 
 ### menial
@@ -3063,7 +3063,7 @@
 
 **科研用法**　量、信号或性能降低，也可指重要性变小
 
-- The temperature gradient diminished during cooling.
+- The temperature gradient diminished as the planetary interior cooled.
 - The signal diminished as the sample concentration fell.
 
 ### spontaneous
@@ -3073,7 +3073,7 @@
 - We took a spontaneous trip to the coast.
 - Her laughter was spontaneous.
 
-**科研用法**　热力学自发性针对指定条件，也可指无明确外部触发的观察事件
+**科研用法**　热力学中指过程在指定条件下具有自发方向，未说明速率。结晶中的 spontaneous nucleation 指未刻意加晶种而出现的成核，未必是均相。
 
 - The reaction is thermodynamically spontaneous under the stated conditions.
-- Spontaneous nucleation occurred before seed addition.
+- Spontaneous nucleation was observed in samples to which no seed crystals had been added.
