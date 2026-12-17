@@ -2,7 +2,7 @@
 
 [60 组总目录](gre3000-group-plan.md) · [第 01 组](#第-01-组) · [第 02 组](#第-02-组) · [第 03 组](#第-03-组) · [第 04 组](#第-04-组) · [第 05 组](#第-05-组)
 
-**本卷 250 词、1,000 句。** 每词先写日常义，再写科研写作中的技术义或一般学术用法，各附两句原创英文例句。涉及历史、文学等语境时，例句展示相应学科的自然用法。
+**本卷 250 词、1,000 句。** 每词先写日常义，再写科研写作中的技术义或一般学术用法，各附两句原创英文例句。按词的常见用法选取学术语境，包括工程与材料、计算与统计、地球科学、生命科学，以及社会科学与人文。书面或罕见词会标注语体。
 
 ## 第 01 组
 
@@ -37,7 +37,7 @@
 
 **科研用法**　资源投入或明确承诺
 
-- The pilot required a commitment of staff time.
+- The clinical trial required a commitment of staff time.
 - The protocol reflected a commitment to transparent reporting.
 
 ### stingy
@@ -122,7 +122,7 @@
 **科研用法**　分钟作时间单位；形容微小差异
 
 - The bed was purged for one minute.
-- Minute changes in diameter affected the pressure drop.
+- Minute timing differences changed the reconstructed signal.
 
 ### slake
 
@@ -155,7 +155,7 @@
 - The trick was beyond my ken.
 - Such matters lay outside her ken.
 
-**科研用法**　历史或评论文体可指理解范围，很少用于技术稿
+**科研用法**　历史或评论文体可指人的认知范围，通常要写明是谁所知的事。
 
 - The historian describes phenomena outside the physicians' ken.
 - The essay considers processes beyond the ken of early observers.
@@ -325,7 +325,7 @@
 
 **科研用法**　限制测量、解释或比较
 
-- Sensor drift hampered detection of early breakthrough.
+- Motion artefacts hampered the detection of small lesions.
 - Missing metadata hampered comparison across facilities.
 
 ### lissome
@@ -484,7 +484,7 @@
 **科研用法**　隔离样品、植株或暂时禁止使用可疑数据
 
 - Imported seedlings were quarantined before testing.
-- Files with invalid checksums were quarantined.
+- The malware scanner quarantined the executable.
 
 ### polymath
 
@@ -709,10 +709,10 @@
 - They had a tiff over dinner.
 - The tiff was soon forgotten.
 
-**科研用法**　非正式的争执；大写 TIFF 是影像格式
+**科研用法**　小争执常作研究对象或受访者用语。大写 TIFF 是不同来源的影像格式缩写。
 
 - Interviewees described the episode as a minor tiff.
-- Micrographs were saved as TIFF files.
+- A TIFF file preserves the full intensity range in this workflow.
 
 ### sanctimonious
 
@@ -1134,7 +1134,7 @@
 **科研用法**　湍流的，流场出现不规则波动和混合
 
 - The flow became turbulent downstream of the contraction.
-- A turbulent mixing model was used for the free jet.
+- The model resolved turbulent mixing in the atmospheric boundary layer.
 
 ### ration
 
@@ -1183,7 +1183,7 @@
 
 **科研用法**　医学中可指进展缓慢的疾病
 
-- The lesion followed an indolent course.
+- The tumour followed an indolent course over the observation period.
 - Indolent cases were analysed separately from rapidly progressing cases.
 
 ### foolproof
@@ -1550,7 +1550,7 @@
 
 ### effluvium
 
-**日常义**　散发出的难闻气体或气味，书面
+**日常义**　散发出的气体或挥发物，常指带恶臭的气体，书面
 
 - An effluvium rose from the drain.
 - They fled the effluvium from the bins.
@@ -1694,7 +1694,7 @@
 
 ### verse
 
-**日常义**　诗；诗节
+**日常义**　诗、韵文；一节诗或经文，按语境判断
 
 - The child memorised a verse.
 - She prefers verse to prose.
@@ -1834,7 +1834,7 @@
 **科研用法**　宗教史中指忏悔或补赎实践
 
 - The manuscript lists forms of public penance.
-- The study traces changes in penitential practice through references to penance.
+- The historian compares public acts of penance across the two traditions.
 
 ### trifling
 
@@ -2052,7 +2052,7 @@
 **科研用法**　农学中的成熟过程或材料组织熟化
 
 - The fruits ripened at different rates.
-- Smaller crystals dissolved as the suspension underwent Ostwald ripening.
+- During Ostwald ripening, small crystals dissolved and material redeposited on larger crystals.
 
 参照 · [IUPAC · Ostwald ripening](https://goldbook.iupac.org/terms/view/O04348)
 
@@ -2114,7 +2114,7 @@
 **科研用法**　制度性处分或正式批评
 
 - The records distinguish censure from dismissal.
-- The committee censured the conduct described in the report.
+- The disciplinary committee formally censured the senior official.
 
 ### gild
 
@@ -2149,7 +2149,7 @@
 
 **科研用法**　材料变形；计算中可指变换时间或坐标
 
-- The membrane warped after drying.
+- The wooden panel warped as its moisture content became uneven.
 - Dynamic time warping aligned the concentration profiles.
 
 ### opaque
@@ -2322,7 +2322,7 @@
 
 ### ravish
 
-**日常义**　使欣喜，文学用法；旧义亦指强暴
+**日常义**　使着迷，文学用法；另有强暴义，须按语境辨认。
 
 - The music ravished the audience.
 - The young poet was ravished by the view.
@@ -2725,7 +2725,7 @@
 - The team made a phenomenal comeback.
 - The food was phenomenal.
 
-**科研用法**　现象学和心理学中可指主观体验层面的
+**科研用法**　心灵哲学和认知科学中指体验本身的主观性质。日常的「惊人的」也是论文评论中可能出现的普通义。
 
 - The distinction concerns phenomenal rather than behavioural reports.
 - The study examines phenomenal differences in colour experience.
@@ -3034,7 +3034,7 @@
 
 **日常义**　无可指摘的，可接受的
 
-- Her manners were unexceptionable.
+- Nobody raised an objection to her unexceptionable manners.
 - The hotel was unexceptionable but plain.
 
 **科研用法**　指方法或安排没有明显问题；与 unexceptional 不同
