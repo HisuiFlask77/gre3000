@@ -1,20 +1,24 @@
 # GRE 3000 固定乱序分组
 
-**进度 · 10/60 组，500/3,034 个不同词。** 第 01–10 组有完整的日常义、科研用法及各两句原创英文例句。第 11–60 组列出固定词序，供后续填充。
+**进度 · 20/60 组，1,000/3,034 个不同词。** 第 01–20 组有日常义、科研用法及各两句原创英文例句。第 21–60 组列出固定词序，供后续填充。
 
 | 组别 | 每组词数 | 状态 |
 |---|---:|---|
 | [01–05](gre3000-groups-01-05.md) | 50 | 已完成 |
 | [06–10](gre3000-groups-06-10.md) | 50 | 已完成 |
-| [11–26](#第-11-组) | 50 | 已排定 |
+| [11–15](gre3000-groups-11-15.md) | 50 | 已完成 |
+| [16–20](gre3000-groups-16-20.md) | 50 | 已完成 |
+| [21–26](#第-21-组) | 50 | 已排定 |
 | [27–60](#第-27-组) | 51 | 已排定 |
 
 ### 分组与核对
 
 - 采用指定的 [GRE-CN CSV](https://github.com/LER0ever/GRE-CN/blob/master/L-GRE-%E8%AF%8D%E6%B1%87/L-GRE-%E5%86%8D%E8%A6%81%E4%BD%A0%E5%91%BD3000/L-GRE-%E5%86%8D%E8%A6%81%E4%BD%A0%E5%91%BD3000%E9%A1%BA%E5%BA%8F%E7%89%88/L-GRE-%E5%86%8D%E8%A6%81%E4%BD%A0%E5%91%BD3000.csv)，以不区分大小写的词头去重，保留重音符号。各词只归入一组。
 - 用固定种子 303460 进行可复现的打乱。已编写的 73 个词先打乱均匀分配到前十组，其余词从已打乱的词池依次补足，每组再打乱一次。
-- 前十组 499 个词能在 [Open English WordNet 2025](https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition) 的词头或变体数据中精确找到。另一个带重音符号的词 [blasé](https://dictionary.cambridge.org/dictionary/english/blase) 以 Cambridge 词典核对。该数字反映词头覆盖，部分罕用义和技术搭配另在正文中注明来源。例句是原创语境示例。
+- 前二十组 997 个词能在 [Open English WordNet 2025](https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition) 的词头或变体数据中精确找到。另查 Cambridge 的 [blasé](https://dictionary.cambridge.org/dictionary/english/blase) 和 [valorize](https://dictionary.cambridge.org/dictionary/english/valorize)，以及 Webster 的 [incogitant](https://1828.mshaffer.com/d/word/incogitant)。该数字反映词头覆盖，部分罕用义和技术搭配另在正文中注明来源。例句是原创语境示例。
 - 原 CSV SHA-256 · `40d4970fa2261cc54b58e00163069c15fba89721b977e59bdc3350f829a368ce`
+
+第 01–10 组已复核。修订包括词形与拼写、术语定义、学术语体、例句自然度，并加入跨学科例句。
 
 ### 组号导航
 
@@ -172,7 +176,7 @@ demonstrate · menial · pigment · diatribe · fallacious · specious · brandi
 
 ## 第 11 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-11-15.md#第-11-组) · 50 词
 
 aver · decorous · advert · wheedle · harangue · homely · debilitate · congruent · instigate · hegemony
 
@@ -186,7 +190,7 @@ refreshing · annoy · synopsis · esteem · discreet · tirade · stitch · def
 
 ## 第 12 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-11-15.md#第-12-组) · 50 词
 
 cohesive · manacle · disinter · miscreant · spurious · miserly · ruse · teeming · rankle · exceptional
 
@@ -200,7 +204,7 @@ halfhearted · entreat · dally · purlieu · gust · mite · adventitious · en
 
 ## 第 13 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-11-15.md#第-13-组) · 50 词
 
 tangle · pedagogical · remorse · awe · nicety · excrete · peck · resign · surrender · demoralize
 
@@ -214,7 +218,7 @@ squelch · saturate · resolute · malign · painstaking · jaundice · bribe ·
 
 ## 第 14 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-11-15.md#第-14-组) · 50 词
 
 sere · invective · gush · absurd · anachronism · aloft · winsome · paltry · dank · catharsis
 
@@ -228,7 +232,7 @@ abreast · scission · ingenious · ethos · subjugate · gamble · onset · can
 
 ## 第 15 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-11-15.md#第-15-组) · 50 词
 
 digress · syllogism · earsplitting · manumit · undue · perceptible · knack · argument · pique · pseudonym
 
@@ -242,7 +246,7 @@ subservient · deft · glower · culpable · orthodox · hamstring · impromptu 
 
 ## 第 16 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-16-20.md#第-16-组) · 50 词
 
 blurt · glisten · perspicuity · scintillate · excursive · travesty · usher · nexus · hilarious · malodorous
 
@@ -256,7 +260,7 @@ misgiving · catastrophe · corrugated · hie · extemporize · adulate · doodl
 
 ## 第 17 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-16-20.md#第-17-组) · 50 词
 
 infatuate · unflagging · humiliate · spoof · hard-bitten · admonish · engender · prohibitive · repatriate · scant
 
@@ -270,7 +274,7 @@ precipitation · content · rehabilitate · cessation · stricture · sacrosanct
 
 ## 第 18 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-16-20.md#第-18-组) · 50 词
 
 matriculate · acquainted · pusillanimous · tortuous · retort · coarse · dreary · fanciful · exorcise · evacuate
 
@@ -284,7 +288,7 @@ concede · meander · remunerate · enact · preen · ascendant · retrospective
 
 ## 第 19 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-16-20.md#第-19-组) · 50 词
 
 hoard · allure · debacle · nautical · hubris · mash · pliant · grueling · beset · retaliate
 
@@ -298,7 +302,7 @@ innocuous · runic · constitute · wanting · rustic · reprove · temporize ·
 
 ## 第 20 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-16-20.md#第-20-组) · 50 词
 
 eccentric · mastery · divulge · preternatural · fleeting · glacial · sarcasm · palatable · countermand · chivalrous
 
