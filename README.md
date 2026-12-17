@@ -1,2 +1,6 @@
 # gre3000
-GRE vocabulary for everyday English and chemical engineering research writing
+
+GRE 词汇的日常义与化工科研写作用法。
+
+- [词义与例句](gre3000.md) · 已编写 73 个词条，每词四个原创例句。
+- [全词条索引](gre3000-index.md) · 源 CSV 中的 3,034 个不同词、整理口径及来源许可。
