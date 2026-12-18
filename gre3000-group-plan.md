@@ -1,6 +1,6 @@
 # GRE 3000 固定乱序分组
 
-**进度 · 20/60 组，1,000/3,034 个不同词。** 第 01–20 组有日常义、科研用法及各两句原创英文例句。第 21–60 组列出固定词序，供后续填充。
+**进度 · 60/60 组，3,034/3,034 个不同词。** 第 01–60 组有日常义、科研用法及各两句原创英文例句，共 12,136 句。
 
 | 组别 | 每组词数 | 状态 |
 |---|---:|---|
@@ -8,14 +8,20 @@
 | [06–10](gre3000-groups-06-10.md) | 50 | 已完成 |
 | [11–15](gre3000-groups-11-15.md) | 50 | 已完成 |
 | [16–20](gre3000-groups-16-20.md) | 50 | 已完成 |
-| [21–26](#第-21-组) | 50 | 已排定 |
-| [27–60](#第-27-组) | 51 | 已排定 |
+| [21–25](gre3000-groups-21-25.md) | 50 | 已完成 |
+| [26–30](gre3000-groups-26-30.md) | 50–51 | 已完成 |
+| [31–35](gre3000-groups-31-35.md) | 51 | 已完成 |
+| [36–40](gre3000-groups-36-40.md) | 51 | 已完成 |
+| [41–45](gre3000-groups-41-45.md) | 51 | 已完成 |
+| [46–50](gre3000-groups-46-50.md) | 51 | 已完成 |
+| [51–55](gre3000-groups-51-55.md) | 51 | 已完成 |
+| [56–60](gre3000-groups-56-60.md) | 51 | 已完成 |
 
 ### 分组与核对
 
 - 采用指定的 [GRE-CN CSV](https://github.com/LER0ever/GRE-CN/blob/master/L-GRE-%E8%AF%8D%E6%B1%87/L-GRE-%E5%86%8D%E8%A6%81%E4%BD%A0%E5%91%BD3000/L-GRE-%E5%86%8D%E8%A6%81%E4%BD%A0%E5%91%BD3000%E9%A1%BA%E5%BA%8F%E7%89%88/L-GRE-%E5%86%8D%E8%A6%81%E4%BD%A0%E5%91%BD3000.csv)，以不区分大小写的词头去重，保留重音符号。各词只归入一组。
 - 用固定种子 303460 进行可复现的打乱。已编写的 73 个词先打乱均匀分配到前十组，其余词从已打乱的词池依次补足，每组再打乱一次。
-- 前二十组 997 个词能在 [Open English WordNet 2025](https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition) 的词头或变体数据中精确找到。另查 Cambridge 的 [blasé](https://dictionary.cambridge.org/dictionary/english/blase) 和 [valorize](https://dictionary.cambridge.org/dictionary/english/valorize)，以及 Webster 的 [incogitant](https://1828.mshaffer.com/d/word/incogitant)。该数字反映词头覆盖，部分罕用义和技术搭配另在正文中注明来源。例句是原创语境示例。
+- 前 60 组有 3,016 个词在 [Open English WordNet 2025](https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition) 的词头或变体中精确匹配。另 18 个词查阅了词典或相关学术资料，链接在对应词条下。此为词头覆盖检查，部分罕用义和技术搭配另外标注来源。例句均为原创语境示例。
 - 原 CSV SHA-256 · `40d4970fa2261cc54b58e00163069c15fba89721b977e59bdc3350f829a368ce`
 
 第 01–10 组已复核。修订包括词形与拼写、术语定义、学术语体、例句自然度，并加入跨学科例句。
@@ -316,7 +322,7 @@ sepulchral · virtuoso · footloose · boon · clarity · replenish · engross �
 
 ## 第 21 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-21-25.md#第-21-组) · 50 词
 
 safeguard · sound · seminal · deracinate · iniquity · temporal · caveat · deadlock · cliquish · vivacious
 
@@ -330,7 +336,7 @@ eavesdrop · exhilarate · impunity · lenient · frothy · ostensible · idiosy
 
 ## 第 22 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-21-25.md#第-22-组) · 50 词
 
 civility · irascible · gobble · lethal · propriety · groggy · stultify · ferocious · carouse · premeditate
 
@@ -344,7 +350,7 @@ contrite · appropriate · animus · garrulous · stonewall · cipher · connive
 
 ## 第 23 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-21-25.md#第-23-组) · 50 词
 
 hallmark · extort · stalwart · prevalent · curmudgeon · liberal · posture · guzzle · speck · edifice
 
@@ -358,7 +364,7 @@ savory · synergic · imperious · intensify · transparent · ecstasy · fatefu
 
 ## 第 24 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-21-25.md#第-24-组) · 50 词
 
 distinctive · reverberate · petrify · self-absorbed · heterodox · escort · diplomatic · pompous · assert · submerge
 
@@ -372,7 +378,7 @@ glossy · deprivation · overlap · sling · hobble · expiate · shrink · pros
 
 ## 第 25 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-21-25.md#第-25-组) · 50 词
 
 tardy · rejoice · hackneyed · august · sluggish · fledgling · demography · commotion · prowl · mirth
 
@@ -386,7 +392,7 @@ combustible · subterfuge · petition · lionize · sop · peruse · repeal · p
 
 ## 第 26 组
 
-50 词 · 已排定
+[查看本组词义及例句](gre3000-groups-26-30.md#第-26-组) · 50 词
 
 fleet · venial · petty · apocalyptic · futile · spendthrift · parrot · consensus · ill-bred · commingle
 
@@ -400,7 +406,7 @@ tame · incite · vagary · incinerate · gauche · excoriate · smirk · shopwo
 
 ## 第 27 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-26-30.md#第-27-组) · 51 词
 
 drollness · budge · self-perpetuating · sift · regenerate · bedeck · symbiosis · licentious · gigantic · piebald
 
@@ -416,7 +422,7 @@ illusory
 
 ## 第 28 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-26-30.md#第-28-组) · 51 词
 
 deluge · intercessor · dictate · clumsy · oblivious · flaw · caricature · raspy · remnant · callow
 
@@ -432,7 +438,7 @@ duplicitous
 
 ## 第 29 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-26-30.md#第-29-组) · 51 词
 
 linger · trickle · beige · insular · agitate · privation · sanity · gargantuan · obeisance · rabid
 
@@ -448,7 +454,7 @@ skullduggery
 
 ## 第 30 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-26-30.md#第-30-组) · 51 词
 
 ravenous · soliloquy · grit · rupture · coax · commend · provisional · muffle · jocund · abstain
 
@@ -464,7 +470,7 @@ infinite
 
 ## 第 31 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-31-35.md#第-31-组) · 51 词
 
 disjointed · intelligible · banal · piquant · decrepit · preposterous · carefree · nascent · restless · dated
 
@@ -480,7 +486,7 @@ compose
 
 ## 第 32 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-31-35.md#第-32-组) · 51 词
 
 lug · restitution · episodic · byzantine · swindle · accolade · reconcile · trumpet · misanthropic · flatter
 
@@ -496,7 +502,7 @@ desecrate
 
 ## 第 33 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-31-35.md#第-33-组) · 51 词
 
 persistence · ameliorate · disseminate · pry · homage · versed · atrocious · venue · cultivate · diversity
 
@@ -512,7 +518,7 @@ mockery
 
 ## 第 34 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-31-35.md#第-34-组) · 51 词
 
 rift · diaphanous · fretful · secluded · revive · anonymous · accidental · commensurate · odium · sumptuous
 
@@ -528,7 +534,7 @@ stint
 
 ## 第 35 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-31-35.md#第-35-组) · 51 词
 
 champion · concur · careen · finicky · abandon · threadbare · cowardice · anathema · stock · perfidy
 
@@ -544,7 +550,7 @@ synchronous
 
 ## 第 36 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-36-40.md#第-36-组) · 51 词
 
 aphorism · ratify · snare · prevaricate · apathy · elliptical · chimera · favorable · truant · draconian
 
@@ -560,7 +566,7 @@ nettle
 
 ## 第 37 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-36-40.md#第-37-组) · 51 词
 
 proliferate · zesty · nondescript · calligraphy · peculiarity · incense · endemic · peripatetic · pristine · amiable
 
@@ -576,7 +582,7 @@ purvey
 
 ## 第 38 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-36-40.md#第-38-组) · 51 词
 
 elevate · recant · incandescent · credence · vaccinate · balm · gainsay · susceptible · fail-safe · tact
 
@@ -592,7 +598,7 @@ disgorge
 
 ## 第 39 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-36-40.md#第-39-组) · 51 词
 
 jog · leaven · knotty · burlesque · ragged · palatial · conjure · quaff · agility · metaphor
 
@@ -608,7 +614,7 @@ guardian
 
 ## 第 40 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-36-40.md#第-40-组) · 51 词
 
 euphoria · breach · slapdash · lament · clan · leery · guile · bait · punctilious · vocation
 
@@ -624,7 +630,7 @@ racy
 
 ## 第 41 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-41-45.md#第-41-组) · 51 词
 
 tremendous · personable · affliction · implement · explicate · surly · alienate · compelling · ineffable · tawdry
 
@@ -640,7 +646,7 @@ incessant
 
 ## 第 42 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-41-45.md#第-42-组) · 51 词
 
 province · harbinger · cache · automatic · cynic · crave · vilify · exonerate · enfranchise · obsequious
 
@@ -656,7 +662,7 @@ enlighten
 
 ## 第 43 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-41-45.md#第-43-组) · 51 词
 
 abject · esoteric · doff · offhand · doom · sleek · inert · lucrative · intimate · forestall
 
@@ -672,7 +678,7 @@ harbor
 
 ## 第 44 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-41-45.md#第-44-组) · 51 词
 
 delusion · toady · imprecise · naysay · forebode · scour · execrate · typo · acrimonious · trudge
 
@@ -688,7 +694,7 @@ flippancy
 
 ## 第 45 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-41-45.md#第-45-组) · 51 词
 
 moth-eaten · jettison · acclimate · depreciate · epic · sanction · sabotage · intrigue · emollient · paragon
 
@@ -704,7 +710,7 @@ neophyte
 
 ## 第 46 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-46-50.md#第-46-组) · 51 词
 
 curt · ramshackle · perfunctory · derelict · fury · committed · apostasy · abdicate · badger · elude
 
@@ -720,7 +726,7 @@ provenance
 
 ## 第 47 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-46-50.md#第-47-组) · 51 词
 
 rail · bellwether · serene · mentor · denigrate · hive · illuminati · coda · intemperate · padding
 
@@ -736,7 +742,7 @@ numb
 
 ## 第 48 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-46-50.md#第-48-组) · 51 词
 
 grovel · vestige · observant · clasp · malcontent · chagrin · redoubtable · roil · withdraw · spartan
 
@@ -752,7 +758,7 @@ prologue
 
 ## 第 49 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-46-50.md#第-49-组) · 51 词
 
 eclat · repine · postulate · inch · ostentatious · groundless · illiteracy · dramatic · backhanded · paradigm
 
@@ -768,7 +774,7 @@ dissolute
 
 ## 第 50 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-46-50.md#第-50-组) · 51 词
 
 modicum · elastic · retrieve · don · chicanery · accumulate · contumacious · fatuous · dissect · coquette
 
@@ -784,7 +790,7 @@ appeal
 
 ## 第 51 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-51-55.md#第-51-组) · 51 词
 
 infuse · embryonic · torpor · tender · gloat · tenacious · mellifluous · flabby · squall · univocal
 
@@ -800,7 +806,7 @@ tangible
 
 ## 第 52 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-51-55.md#第-52-组) · 51 词
 
 scads · aspersion · deposit · crutch · alloy · faultfinder · germane · pensive · simulate · abridge
 
@@ -816,7 +822,7 @@ kindred
 
 ## 第 53 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-51-55.md#第-53-组) · 51 词
 
 dismantle · scandalous · rapscallion · theatrical · negligent · credulous · syllabus · fidelity · rickety · jape
 
@@ -832,7 +838,7 @@ ephemeral
 
 ## 第 54 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-51-55.md#第-54-组) · 51 词
 
 emigrate · rehearsal · gear · flush · interregnum · incorrigible · mime · haven · savvy · terminology
 
@@ -848,7 +854,7 @@ sedate
 
 ## 第 55 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-51-55.md#第-55-组) · 51 词
 
 affectation · anesthetic · windbag · conceal · compunction · disabuse · banter · nebulous · tyro · tinge
 
@@ -864,7 +870,7 @@ grandeur
 
 ## 第 56 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-56-60.md#第-56-组) · 51 词
 
 counterpart · forthright · decadence · pungent · canard · glitch · cherubic · stodgy · scrutable · needy
 
@@ -880,7 +886,7 @@ itinerant
 
 ## 第 57 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-56-60.md#第-57-组) · 51 词
 
 pandemonium · sinecure · adulterate · adore · anarchist · slight · mosaic · indoctrinate · frivolous · bliss
 
@@ -896,7 +902,7 @@ annul
 
 ## 第 58 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-56-60.md#第-58-组) · 51 词
 
 enmity · worldly · virtuous · repress · flirt · aggravate · edible · consolidate · whet · maladroit
 
@@ -912,7 +918,7 @@ patchwork
 
 ## 第 59 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-56-60.md#第-59-组) · 51 词
 
 arid · nil · rectitude · cagey · clog · expedite · backslide · waylay · demur · crescendo
 
@@ -928,7 +934,7 @@ homily
 
 ## 第 60 组
 
-51 词 · 已排定
+[查看本组词义及例句](gre3000-groups-56-60.md#第-60-组) · 51 词
 
 apparition · rein · supine · prate · altruism · fascinate · redundant · cryptic · mar · showmanship
 
